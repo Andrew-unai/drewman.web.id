@@ -1,11 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrew</title>
+<meta charset="UTF-8">
+<title>Unilever Indonesia | Unilever</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Selamat datang di Unilever Indonesia. Menciptakan daya tarik dalam skala luas melalui brand, sains, teknologi, dan keberlanjutan.">
+<link rel="icon" type="image/png" href="core-assets/logos/favicon.png">
+<link rel="apple-touch-icon" href="core-assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <h1>Welcome to Andrew Website</h1>
+<body class="overflow-x-hidden bg-[#00316b] font-['Outfit',sans-serif] text-base text-white antialiased [&_*:focus-visible]:outline-2 [&_*:focus-visible]:outline-offset-2 [&_*:focus-visible]:outline-[#ff8a1f]">
+
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#00316b] focus:shadow-lg">Lewati ke konten</a>
+
+<!-- HEADER -->
+<header class="relative z-50 h-16 overflow-hidden bg-[#00316b] md:h-[86px]">
+<div aria-hidden="true" class="pointer-events-none absolute inset-y-0 right-0 w-[55%] bg-[url(core-assets/background/Aurora-top-darkmode.CKvz9q6z.webp)] bg-cover bg-right opacity-90 mix-blend-screen"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_140%_at_92%_55%,rgba(126,78,255,0.62)_0%,rgba(24,140,255,0.28)_45%,transparent_75%),linear-gradient(90deg,rgba(0,49,107,0.96)_0%,rgba(0,55,122,0.82)_55%,rgba(16,52,140,0.35)_100%)]"></div>
+<div class="relative flex h-full items-center justify-between pl-5 pr-4 md:pl-8">
+<a href="#home" aria-label="Unilever, ke beranda"><img id="logo" src="core-assets/logos/logo-wordmark.svg" alt="Logo Unilever" class="h-6 w-auto transition-opacity md:h-7"></a>
+<button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" class="inline-flex h-[37px] items-center gap-2.5 rounded-l-none rounded-r-full bg-white pl-3 pr-5 text-base font-semibold text-[#0050a0] transition hover:bg-[#d9ecff] aria-expanded:bg-[#a8f1ff]">
+<span id="ico-open"><span aria-hidden="true" class="inline-block size-5 shrink-0 bg-current [mask-image:url(core-assets/icons/functional/hamburger.svg)] [-webkit-mask-image:url(core-assets/icons/functional/hamburger.svg)] [mask-size:contain] [-webkit-mask-size:contain] [mask-repeat:no-repeat] [-webkit-mask-repeat:no-repeat] [mask-position:center] [-webkit-mask-position:center] "></span></span>
+<svg id="ico-close" hidden aria-hidden="true" viewBox="0 0 24 24" class="size-5 fill-none stroke-current" stroke-width="2"><path d="M5 5l14 14M19 5L5 19"/></svg>
+<span id="menu-label">Daftar</span></button>
+</div>
+</header>
+
+<!-- MENU DAFTAR -->
+<div id="menu" hidden class="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto bg-[#004f9f] md:top-[86px]">
+<form id="drawer-search-form" role="search" class="flex items-center gap-2 px-5 py-[34px] md:px-12">
+<label for="menu-q" class="text-base font-bold">Search</label>
+<input id="menu-q" name="q" type="search" placeholder="Masukkan kata kunci untuk mencari" class="h-9 min-w-0 flex-1 rounded-l-full border-2 border-[#ff8a1f] bg-[#00316b] px-4 text-base text-white placeholder:text-white">
+<button type="submit" aria-label="Cari" class="grid h-9 w-11 place-items-center rounded-r-full bg-white text-[#0066d6] hover:bg-[#d9ecff]"><span aria-hidden="true" class="inline-block size-6 shrink-0 bg-current [mask-image:url(core-assets/icons/functional/search.svg)] [-webkit-mask-image:url(core-assets/icons/functional/search.svg)] [mask-size:contain] [-webkit-mask-size:contain] [mask-repeat:no-repeat] [-webkit-mask-repeat:no-repeat] [mask-position:center] [-webkit-mask-position:center] "></span></button>
+</form>
+<nav aria-label="Menu utama"><ul class="border-t border-[#0a6bd6]">
+<li class="border-b border-[#0a6bd6] px-5 py-[15px]"><a href="#home" lang="en" class="menu-link text-base font-semibold underline underline-offset-2">View this site in English</a></li>
+<li class="border-b border-[#0a6bd6] px-5 py-[15px]"><a href="#tentang" class="menu-link text-base font-semibold hover:underline">Perusahaan kami</a></li>
+<li class="border-b border-[#0a6bd6] px-5 py-[15px]"><a href="#brand" class="menu-link text-base font-semibold hover:underline underline underline-offset-2">Brand kami</a></li>
+<li class="border-b border-[#0a6bd6] px-5 py-[15px]"><a href="#keberlanjutan" class="menu-link text-base font-semibold hover:underline">Keberlanjutan</a></li>
+<li class="border-b border-[#0a6bd6] px-5 py-[15px]"><a href="#berita" class="menu-link text-base font-semibold hover:underline">Berita</a></li>
+<li class="border-b border-[#0a6bd6] px-5 py-[15px]"><a href="#kontak" class="menu-link text-base font-semibold hover:underline">Investor</a></li>
+<li class="border-b border-[#0a6bd6] px-5 py-[15px]"><a href="#karier" class="menu-link text-base font-semibold hover:underline underline underline-offset-2">Karier</a></li>
+</ul></nav>
+</div>
+
+<main id="main-content"></main>
 </body>
 </html>
